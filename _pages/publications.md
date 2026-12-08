@@ -9,6 +9,7 @@ A full list of my publications can also be found on [my Google Scholar profile](
 # Journal Articles
 
 ## 2027
+- Heling Jiang, Leyuan Xu, Xibin Wang, and **Yanhao Wang**. 2027. Dual-level semantic alignment with large language models for distantly supervised relation extraction. *Neurocomputing*, 715:135871. [[Link]](https://doi.org/10.1016/j.neucom.2026.135871)
 - Zhanyi Hu, Xuhong Wang, Cen Chen, and **Yanhao Wang**. 2027. Backspin: A Backdoor Attack Framework for Split Learning Based on Smashed Data. *Neural Networks*, 205:109402. [[Link]](https://doi.org/10.1016/j.neunet.2026.109402)
 
 ## 2026
@@ -65,7 +66,12 @@ A full list of my publications can also be found on [my Google Scholar profile](
 
 # Conference Papers
 
+## 2027
+- Wei Liu, **Yanhao Wang**, Panfeng Chen, Hui Li, and Xibin Wang. 2027. PSR: Path-Guided Subgraph Retrieval for Knowledge Graph-Enhanced LLM Reasoning. To appear in the Forty-First AAAI Conference on Artificial Intelligence (AAAI).
+- Zhengxi Chen, Yutian Xu, **Yanhao Wang**, Hua Tian, Shengtian Min, Shengjie Xia, Hui Li. 2027. Retrieval-Augmented Generation with Evidence State Management for Open-Domain Question Answering over Tables and Text. To appear in the Forty-First AAAI Conference on Artificial Intelligence (AAAI).
+
 ## 2026
+- Weichen Zhao, Zhiqiang Hu, Bohai Wang, Lianxin Li, **Yanhao Wang**, Huiqi Hu, Minghao Zhao, and Weining Qian. 2026. Fast Out-of-Memory Graph Indexing via Partitioned Block-Local Computation for Approximate Nearest Neighbor Search. Proceedings of the VLDB Endowment, 20(4):1066-1079. [[Link]](https://doi.org/10.14778/3872057.3872066)
 - Yu Liu, Cen Chen, **Yanhao Wang**, Hua Wei, and Junjun Zhang. 2026. A Hierarchical Reinforcement Learning Framework for Formulaic Alpha Factor Generation and Adaptive Composition. In Proceedings of the 35th ACM International Conference on Information and Knowledge Management (CIKM), pages 3317-3327. [[Link]](https://doi.org/10.1145/3799682.3841154)
 - Ting Hou, **Yanhao Wang**, Yiping Wang, Cen Chen, Minghao Zhao, and Fan Dang. 2026. Multi-objective Submodular Maximization with Differential Privacy. In Machine Learning and Knowledge Discovery in Databases. Research Track - European Conference, ECML PKDD 2026, Naples, Italy, September 7–11, 2026, Proceedings, Part IV, pages 703-720. [[Link]](https://doi.org/10.1007/978-3-032-37667-1_40)
 - Fan Liu, **Yanhao Wang**, Min Zhang, Zhikang Chen, Zeyuan Li, Lewei He, and Jiahui Pan. 2026. Think Faster Than Words: Efficient LLM Chain-of-Thought Reasoning via Dynamic Shortcut Decoding. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 28825–28836. [[Link]](https://aclanthology.org/2026.acl-long.1330/)
